@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(125, 255, 179, 0.12), transparent 30%),
+    linear-gradient(180deg, #07110f 0%, #06100f 38%, #030807 100%);
+  color: #ecfff3;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body.desktop-overlay {
+  min-height: 100%;
+  background: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+body.desktop-overlay #root {
+  min-height: 100%;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(15, 32, 28, 0.94), rgba(8, 18, 16, 0.92));
+  backdrop-filter: blur(20px);
+}
+
+.grid-bg {
+  background-image: radial-gradient(circle at 1px 1px, rgba(125, 255, 179, 0.09) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(125, 255, 179, 0.16);
+  border-radius: 999px;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
